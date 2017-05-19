@@ -19,6 +19,6 @@ We are going to demonstrate the possible applications of these softwares, as wel
 We specifically chose collection datasets containing information about works of art from [Picasso](https://en.wikipedia.org/wiki/Pablo_Picasso).
  
 In order to have a unique working environment we set up a vagrant virtual machine with **OpenRefine**, some utilities and the file we will be used during the workshop.
-[Vagrant VM available clicking here](https://github.com/ncarboni/ITNDCH_workshop/releases). For the instruction on how to use the virtual machine please refer to the [Wiki page here]()
+[Vagrant VM available clicking here](https://github.com/ncarboni/ITNDCH_workshop/releases). For the instruction on how to use the virtual machine please refer to the [Wiki page here](https://github.com/ncarboni/ITNDCH_workshop/wiki/Virtual-Machine)
 
 In order to use 3M it is necessary to register. You can do it at this address: http://139.91.183.3/3M/SignUp?lang=en
